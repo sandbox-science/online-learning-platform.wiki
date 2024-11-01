@@ -4,7 +4,7 @@ This project aims to develop an online learning platform that empowers educators
 
 ***
 
-### Development process:
+### Development process
 - [x] **Phase I**
 - [x] **Phase II**: In Progress
 
