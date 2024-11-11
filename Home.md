@@ -13,7 +13,7 @@ This project aims to develop an online learning platform that empowers educators
     - [ ] **Settings**: 
         - [x] **Backend**
         - [ ] **Frontend**: In Progress
-    - [ ] **Student Dashboard**: Backlog
+    - [ ] **Student Dashboard**: In Progress
 
 - [ ] **Phase III**: Backlog
 - [ ] **Phase IV**: Backlog
