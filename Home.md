@@ -8,7 +8,7 @@ Project Flow Diagram -> https://cryptpad.fr/diagram/#/3/diagram/view/6f3a8150730
 
 ### Development process
 - [x] **Phase I**
-- [x] **Phase II**: In Progress
+- [ ] **Phase II**: In Progress
 
     - [x] **Decryption**
     - [x] **Authentication**
@@ -17,7 +17,10 @@ Project Flow Diagram -> https://cryptpad.fr/diagram/#/3/diagram/view/6f3a8150730
         - [ ] **Frontend**: In Progress
     - [ ] **Student Dashboard**: In Progress
 
-- [ ] **Phase III**: Backlog
+- [ ] **Phase III**: In Progress
+
+    - [ ] **Educator Dashboard**: In Progress
+    - [ ] **Upload Content**: Backlog
 - [ ] **Phase IV**: Backlog
 
 ![Planning Diagram](https://github.com/user-attachments/assets/7b54882a-f4b6-4099-91b1-142908494da9)
