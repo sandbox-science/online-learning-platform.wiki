@@ -15,8 +15,8 @@ Project Flow Diagram -> https://cryptpad.fr/diagram/#/3/diagram/view/6f3a8150730
     - [ ] **Settings**: 
         - [x] **Backend**
         - [ ] **Frontend**: In Progress
-    - [ ] **Student Dashboard**:
-        - [ ] **Enrollment**: In Progress
+    - [x] **Student Dashboard**:
+        - [x] **Enrollment**
         - [x] **View Content**
 
 - [x] **Phase III**
