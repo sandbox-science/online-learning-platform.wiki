@@ -4,7 +4,7 @@ This project aims to develop an online learning platform that empowers educators
 
 ***
 
-Project Flow Diagram -> https://cryptpad.fr/diagram/#/3/diagram/view/6f3a8150730e8cdb09061ea889e7c4dd/
+Project Flow Diagram -> https://cryptpad.fr/diagram/#/2/diagram/view/njoTIqbXrGy+Fw0CATT3miVYOTZJL75tVWFZus51bUQ/
 
 ### Development process
 - [x] **Phase I**
