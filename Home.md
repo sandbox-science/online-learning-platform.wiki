@@ -31,3 +31,9 @@ Project Flow Diagram -> https://cryptpad.fr/diagram/#/2/diagram/view/njoTIqbXrGy
     - [x] **View Content**
 
 ![Planning Diagram](https://github.com/user-attachments/assets/7b54882a-f4b6-4099-91b1-142908494da9)
+
+Intro to Git:
+https://cryptpad.fr/slide/#/2/slide/view/gNBsAyOFPuSGelIrOGs8bp764-JhwyLKjHbXEAKP2A0/present/
+
+Knowledge Check CAHSI:
+https://cryptpad.fr/form/#/2/form/view/LVVo6OcJD2JEY286C117rUI4PBoRut+nt7K7u9UegOY/
